@@ -1,0 +1,31 @@
+<section
+  class="home particles-container bg-[var(--navy)] flex justify-center align-items-center h-screen text-center"
+>
+  <img src="assets/tr1.png" alt="" class="img1 img" />
+  <img src="assets/tr1.png" alt="" class="img2 img" />
+  <img src="assets/sc.png" alt="" class="img3 img" />
+  <img src="assets/sc.png" alt="" class="img4 img" />
+  <img src="assets/sc.png" alt="" class="img5 img" />
+  <img src="assets/tr2.png" alt="" class="img6 img" />
+  <img src="assets/tr2.png" alt="" class="img7 img" />
+  <img src="assets/tr2.png" alt="" class="img8 img" />
+  <img src="assets/line.png" alt="" class="img9 img" />
+  <img src="assets/line.png" alt="" class="img0 img" />
+
+  <div class="container m-auto w-[50%]">
+    <img
+      src="assets/avatar.png"
+      class="w-[50%] m-auto my-animated-text"
+      alt=""
+      @h1Animation
+    />
+    <h1 class="text-white mb-[50px] xlSize xlWeight" @h1Animation>
+      Mona Kassem
+    </h1>
+    <p class="text-white" @pAnimation [innerHTML]="wrappedParagraphText"></p>
+
+    <div class="btn-cont" [class.btn-in]="isLoaded">
+      <a class="btn mt-[50px]" (click)="onClick('contact')">Hire me</a>
+    </div>
+  </div>
+</section>

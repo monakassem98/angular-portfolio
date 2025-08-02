@@ -1,0 +1,83 @@
+<div class="container bg-[var(--white)]">
+  <div class="header">Recent works</div>
+  <div class="">
+    <p-tabs value="0" class="tabs">
+      <p-tablist>
+        <p-tab value="0">All Projects</p-tab>
+        <p-tab value="1">HTML & CSS</p-tab>
+        <p-tab value="2">JS & Angular</p-tab>
+      </p-tablist>
+      <p-tabpanels>
+        <p-tabpanel value="0">
+          <div class="cards-container">
+            @for(p of projects; track $index){
+            <div class="card">
+              <div class="img">
+                <div class="overlay">
+                  <div class="tech-cont">
+                    @for(techItem of p.tech; track techItem.name){
+                    <span>{{ techItem.name }}</span>
+                    }
+                  </div>
+                  <h2 class="title">{{ p.title }}</h2>
+                  <div class="btns-cont">
+                    <a href="{{ p.github }}" target="_blank">GitHub</a>
+                    <a href="{{ p.demo }}" target="_blank" class="ml-3">Demo</a>
+                  </div>
+                </div>
+                <img [src]="p.img" [alt]="" />
+              </div>
+            </div>
+            }
+          </div>
+        </p-tabpanel>
+        <p-tabpanel value="1">
+          <div class="cards-container">
+            @for(p of html; track $index){
+            <div class="card">
+              <div class="img">
+                <div class="overlay">
+                  <div class="tech-cont">
+                    @for(techItem of p.tech; track techItem.name){
+                    <span>{{ techItem.name }}</span>
+                    }
+                  </div>
+                  <h2 class="title">{{ p.title }}</h2>
+                  <div class="btns-cont">
+                    <a href="{{ p.github }}" target="_blank">GitHub</a>
+                    <a href="{{ p.demo }}" target="_blank" class="ml-3">Demo</a>
+                  </div>
+                </div>
+                <img [src]="p.img" [alt]="" />
+              </div>
+            </div>
+            }
+          </div>
+        </p-tabpanel>
+        <p-tabpanel value="2">
+          <div class="cards-container">
+            @for(p of js; track $index){
+            <div class="card">
+              <div class="img">
+                <div class="overlay">
+                  <div class="tech-cont">
+                    @for(techItem of p.tech; track techItem.name){
+                    <span>{{ techItem.name }}</span>
+                    }
+                  </div>
+                  <h2 class="title">{{ p.title }}</h2>
+                  <div class="btns-cont">
+                    <a href="{{ p.github }}" target="_blank">GitHub</a>
+                    <a href="{{ p.demo }}" target="_blank" class="ml-3">Demo</a>
+                  </div>
+                </div>
+                <img [src]="p.img" [alt]="" />
+              </div>
+            </div>
+            }
+          </div>
+        </p-tabpanel>
+      </p-tabpanels>
+    </p-tabs>
+  </div>
+</div>

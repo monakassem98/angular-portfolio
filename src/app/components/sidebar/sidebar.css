@@ -1,0 +1,71 @@
+.active {
+  color: var(--gold);
+}
+
+a {
+  color: white;
+}
+
+li {
+  margin: 20px 0;
+}
+
+section {
+  border-right: 2px solid white;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.menu {
+  display: none;
+  margin-top: 50px;
+  margin-left: 10px;
+}
+
+
+@media (max-width: 970px) {
+  section {
+    border-right: 0px;
+  }
+
+  h1 {
+    display: none;
+  }
+
+  nav span {
+    display: none;
+  }
+
+  .sidebar {
+    transform: translateX(-130%);
+    transition: 1s;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  img {
+    display: none;
+  }
+  footer {
+    margin-top: 250px;
+    text-align: center;
+  }
+}
+
+.sidebarIn {
+  transform: translateX(0);
+}
+
+.animate-left {
+  transform: translateX(-130%);
+  transition: ease 1s;
+}
+
+.animate-in {
+  transform: translateX(0);
+}

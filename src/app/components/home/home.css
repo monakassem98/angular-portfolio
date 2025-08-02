@@ -1,0 +1,119 @@
+section {
+  position: relative;
+}
+
+.img {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  opacity: 0.5;
+}
+
+.img1 {
+  top: 40%;
+  left: 12%;
+  transform: rotate(100deg);
+}
+
+.img2 {
+  top: 60%;
+  right: 10%;
+  transform: rotate(40deg);
+}
+
+.img3 {
+  top: 20%;
+  left: 10%;
+  transform: rotate(-20deg);
+}
+
+.img4 {
+  top: 90%;
+  right: 30%;
+  transform: rotate(80deg);
+}
+
+.img5 {
+  top: 43%;
+  left: 90%;
+  transform: rotate(-70deg);
+}
+
+.img6 {
+  top: 88%;
+  left: 5%;
+  transform: rotate(-50deg);
+}
+
+.img7 {
+  top: 5%;
+  right: 10%;
+  transform: rotate(200deg);
+}
+
+.img8 {
+  top: 93%;
+  left: 90%;
+  transform: rotate(160deg);
+}
+
+.img9 {
+  top: 50%;
+  left: 4%;
+  transform: rotate(-340deg);
+}
+
+.img0 {
+  top: 2%;
+  left: 60%;
+}
+
+.container {
+  overflow: hidden;
+}
+
+@media (max-width: 970px) {
+  .container {
+    width: 80%;
+  }
+}
+
+@media (max-width: 550px) {
+  h1 {
+    font-size: 30px;
+  }
+}
+
+.btn-cont {
+  transform: translateY(190%);
+  transition: ease-in-out 2s;
+}
+
+.btn-in {
+  transform: translateY(0);
+}
+
+.btn {
+  animation-name: btn;
+  animation-timing-function: linear;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes btn {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(5deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+  75% {
+    transform: rotate(-5deg);
+  }
+  100% {
+    transform: rotate(-10deg);
+  }
+}

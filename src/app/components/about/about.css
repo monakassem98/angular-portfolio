@@ -1,0 +1,62 @@
+:host ::ng-deep .p-progressbar-label {
+  display: none !important;
+}
+
+:host ::ng-deep .p-progressbar {
+  height: 8px;
+}
+
+:host ::ng-deep .one .p-progressbar-value {
+  background: var(--gold) !important;
+}
+
+:host ::ng-deep .two .p-progressbar-value {
+  background: var(--pink) !important;
+}
+
+:host ::ng-deep .three .p-progressbar-value {
+  background: rgb(108 108 239) !important;
+}
+
+.animate-card {
+  transform: translateX(-170%);
+}
+
+.animate-img {
+  transform: translateX(170%);
+}
+
+.animate-in {
+  transform: translateX(0%);
+  transition: ease 1s;
+}
+
+@media (max-width: 1024px) {
+  .about-container {
+    flex-direction: column-reverse;
+  }
+  section {
+    height: auto;
+  }
+  .card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .card {
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card .txt {
+    margin-top: 50px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .card .skills {
+    width: 100%;
+  }
+}

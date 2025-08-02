@@ -1,0 +1,56 @@
+<section class="container h-[90vh] bg-[var(--white)]">
+  <h2 class="header">About me</h2>
+  <div class="about-container flex justify-evenly items-center overflow-hidden">
+    <div
+      class="card w-[60%] flex justify-between animate-card"
+      [class.animate-in]="isScrolled"
+    >
+      <div class="txt w-[50%]">
+        <p class="w-[100%]">
+          I'm Mona Kassem, a front-end web developer. You can see my talent
+          through my impressive projects . I've created visually stunning and
+          highly functional websites. Feel free to proceed without worrying
+          about the budget. My pleasure to help you creating your website.
+        </p>
+        <a
+          class="btn mt-[30px]"
+          href="https://drive.google.com/file/d/1o7Uy6A2atVUDDW9MN7MWP6vsfTP8CWm3/view?usp=sharing"
+          target="_blank"
+          >Download CV</a
+        >
+      </div>
+
+      <div class="skills w-[40%]">
+        <div>
+          <h2 class="mb-[10px]">HTML</h2>
+          <div class="one">
+            <p-progressbar [value]="90" class="mb-[20px]" />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="mb-[10px]">CSS</h2>
+          <div class="two">
+            <p-progressbar [value]="85" class="mb-[20px]" />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="mb-[10px]">JS</h2>
+          <div class="three">
+            <p-progressbar [value]="75" class="mb-[20px]" />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="mb-[10px]">Angular</h2>
+          <p-progressbar [value]="80" />
+        </div>
+      </div>
+    </div>
+
+    <div class="img w-[250px] animate-img" [class.animate-in]="isScrolled">
+      <img src="../../../assets/about.png" alt="" />
+    </div>
+  </div>
+</section>
