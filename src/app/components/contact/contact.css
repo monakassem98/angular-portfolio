@@ -45,10 +45,10 @@ span {
 
 @media (max-width: 640px) {
   span {
-    font-size: 16px;
+    font-size: 13px;
   }
   .i {
-    font-size: 18px;
+    font-size: 14px;
   }
 }
 
