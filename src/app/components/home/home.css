@@ -86,7 +86,7 @@ section {
 
 .btn-cont {
   transform: translateY(190%);
-  transition: ease-in-out 2s;
+  transition: ease-in-out 1s;
 }
 
 .btn-in {

@@ -21,7 +21,6 @@ import {
   templateUrl: './home.html',
   styleUrl: './home.css',
   animations: [
-    // ... h1Animation remains the same or can be removed if not needed
     trigger('h1Animation', [
       state(
         'in',
@@ -39,7 +38,6 @@ import {
       ]),
     ]),
 
-    // New animation for the p tag to appear letter by letter
     trigger('pAnimation', [
       transition('void => *', [
         query(
@@ -71,12 +69,10 @@ export class Home implements AfterViewInit {
     this.wrappedParagraphText = this.wrapLetters(this.paragraphText);
   }
 
-  // Helper function to wrap each letter in a span
   private wrapLetters(text: string): string {
     return text
       .split('')
       .map((letter) => {
-        // Preserve spaces
         if (letter === ' ') {
           return ' ';
         }
@@ -91,7 +87,6 @@ export class Home implements AfterViewInit {
 
   ngAfterViewInit(): void {}
 
-  // start btn animation
   isLoaded = false;
 
   @HostListener('window:load', [])
