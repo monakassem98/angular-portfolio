@@ -1,0 +1,104 @@
+{
+  "projects": [
+    {
+      "title": "Florita",
+      "img": "/assets/florita.png",
+      "desc": " Discover your dream home with our extensive listings of properties for sale and rent.",
+      "tech": [{ "name": "Angular" }, { "name": "PrimeNg" }],
+      "github": "https://github.com/monakassem98/florita-second",
+      "demo": " ",
+      "category": "js"
+    },
+    {
+      "title": "RooFort",
+      "img": "/assets/roofort.png",
+      "desc": " Discover your dream home with our extensive listings of properties for sale and rent.",
+      "tech": [{ "name": "HTML" }, { "name": "CSS" }, { "name": "JS" }],
+      "github": "https://github.com/monakassem98/RooFort",
+      "demo": "https://monakassem98.github.io/RooFort/",
+      "category": "js"
+    },
+    {
+      "title": "Dino",
+      "img": "assets/dino.png",
+      "desc": "A modern, user-friendly dining experience, built from the ground up",
+      "tech": [{ "name": "HTML" }, { "name": "CSS" }, { "name": "Bootstrap" }],
+      "github": "https://github.com/monakassem98/Dino-restaurant",
+      "demo": "https://monakassem98.github.io/Dino-restaurant/",
+      "category": "html"
+    },
+    {
+      "title": "Jadoo",
+      "img": "assets/jadoo.png",
+      "desc": "A beautifully crafted travel website, designed with care.",
+      "tech": [
+        { "name": "HTML" },
+        { "name": "CSS" },
+        { "name": "JS" },
+        { "name": "BootStrap" }
+      ],
+      "github": "https://github.com/monakassem98/Jadoo",
+      "demo": "https://monakassem98.github.io/Jadoo/",
+      "category": "js"
+    },
+    {
+      "title": "Kasper",
+      "img": "assets/kasper.png",
+      "desc": " Discover your dream home with our extensive listings of properties for sale and rent.",
+      "tech": [{ "name": "HTML" }, { "name": "CSS" }],
+      "github": "https://github.com/monakassem98/kasper",
+      "demo": "https://monakassem98.github.io/kasper/",
+      "category": "html"
+    },
+    {
+      "title": "i-cream",
+      "img": "assets/icream.png",
+      "desc": "Indulge your sweet tooth with i-cream, a visually appealing website.",
+      "tech": [{ "name": "HTML" }, { "name": "CSS" }],
+      "github": "https://github.com/monakassem98/icream",
+      "demo": "https://monakassem98.github.io/icream/",
+      "category": "html"
+    },
+    {
+      "title": "Audiophile",
+      "img": "assets/audiophile.png",
+      "desc": "Upgrade your audio setup with Audiophile and experience the difference.",
+      "tech": [{ "name": "HTML" }, { "name": "CSS" }, { "name": "JS" }],
+      "github": "https://github.com/monakassem98/audiophile",
+      "demo": "https://monakassem98.github.io/audiophile/",
+      "category": "js"
+    },
+    {
+      "title": "Liverpool",
+      "img": "assets/liverpool.png",
+      "desc": "Discover your dream home with our extensive listings of properties for sale and rent.",
+      "tech": [
+        { "name": "HTML" },
+        { "name": "CSS" },
+        { "name": "JS" },
+        { "name": "BootStrap" }
+      ],
+      "github": "https://github.com/monakassem98/liverpool",
+      "demo": "https://monakassem98.github.io/liverpool/",
+      "category": "js"
+    },
+    {
+      "title": "Denso",
+      "img": "assets/denso.png",
+      "desc": "Discover how Denso is driving the future of transportation with cutting-edge solutions.",
+      "tech": [{ "name": "HTML" }, { "name": "CSS" }],
+      "github": "https://github.com/monakassem98/Denso_Project",
+      "demo": "https://monakassem98.github.io/Denso_Project/",
+      "category": "html"
+    },
+    {
+      "title": "Sneakers",
+      "img": "assets/sneakers.png",
+      "desc": "Discover your dream home with our extensive listings of properties for sale and rent.",
+      "tech": [{ "name": "HTML" }, { "name": "CSS" }, { "name": "JS" }],
+      "github": "https://github.com/monakassem98/sneakers",
+      "demo": "https://monakassem98.github.io/sneakers/",
+      "category": "js"
+    }
+  ]
+}
